@@ -2099,7 +2099,30 @@ function loadGameData(game) {
   // NOTE: "User Tickets Sold" ab home page par list nahi hota.
   // Button (showGameTickets) dabane par popup mein tickets dikhte hain.
 }
-  
+  <div style="margin-top:15px; padding:15px; border-top:1px solid #ddd;">
+
+  <h4>🔐 Reset Admin Password</h4>
+
+  <input
+    type="password"
+    id="currentPassInput"
+    placeholder="Old Password"
+    style="width:100%;padding:12px;margin:5px 0;"
+  >
+
+  <input
+    type="password"
+    id="newPassInput"
+    placeholder="New Password"
+    style="width:100%;padding:12px;margin:5px 0;"
+  >
+
+  <button onclick="changeAdminPassword()"
+    style="width:100%;padding:12px;background:#e67e22;color:white;border:0;border-radius:6px;">
+    Reset Password
+  </button>
+
+</div>
 </script>
 </body>
 </html>
