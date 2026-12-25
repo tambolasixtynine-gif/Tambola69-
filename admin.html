@@ -2099,43 +2099,7 @@ function loadGameData(game) {
   // NOTE: "User Tickets Sold" ab home page par list nahi hota.
   // Button (showGameTickets) dabane par popup mein tickets dikhte hain.
 }
-
-// ===================== INIT =====================
-window.onload = function() {
-  const lbl = document.getElementById('h2hPathLabel');
-  if (lbl) lbl.innerText = '/' + H2H_PATH + (H2H_EXTRA_PATHS.length ? ' (+ ' + H2H_EXTRA_PATHS.map(p => '/' + p).join(', ') + ')' : '');
-
-  fillRooms();
-  generateBoard('current');
-  generateBoard('next');
-  generateBoard('friends');
-  generateBoard('headtohead');
-
-  if (db) {
-    bindGlobalListeners();
-    renderPrizeInputs();
-    loadGameData('current');
-    loadGameData('next');
-    loadGameData('headtohead');
-    loadGameData('friends');
-  }
-};
-  window.addEventListener("load", function () {
-  const btn = document.createElement("button");
-  btn.innerText = "Reset Admin Password";
-  btn.style.cssText =
-    "position:fixed;bottom:20px;left:20px;z-index:999999;padding:15px;background:red;color:white;border:0;border-radius:8px;";
-
-  btn.onclick = function () {
-    if (confirm("Admin password reset karna hai?")) {
-      localStorage.removeItem("tambola_admin_password");
-      alert("Password reset! Ab admin password: admin");
-      location.reload();
-    }
-  };
-
-  document.body.appendChild(btn);
-});
+  
 </script>
 </body>
 </html>
