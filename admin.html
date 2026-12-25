@@ -2099,28 +2099,38 @@ function loadGameData(game) {
   // NOTE: "User Tickets Sold" ab home page par list nahi hota.
   // Button (showGameTickets) dabane par popup mein tickets dikhte hain.
 }
-  <div style="margin-top:15px; padding:15px; border-top:1px solid #ddd;">
+  <div id="passwordChangeSection" style="margin-top:15px;">
 
-  <h4>🔐 Reset Admin Password</h4>
+  <details>
+    <summary style="cursor:pointer;color:#007bff;text-align:center;">
+      🔐 Reset Admin Password
+    </summary>
 
-  <input
-    type="password"
-    id="currentPassInput"
-    placeholder="Old Password"
-    style="width:100%;padding:12px;margin:5px 0;"
-  >
+    <div style="padding:12px;">
 
-  <input
-    type="password"
-    id="newPassInput"
-    placeholder="New Password"
-    style="width:100%;padding:12px;margin:5px 0;"
-  >
+      <input
+        type="password"
+        id="currentPassInput"
+        placeholder="Old Password"
+        style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;"
+      >
 
-  <button onclick="changeAdminPassword()"
-    style="width:100%;padding:12px;background:#e67e22;color:white;border:0;border-radius:6px;">
-    Reset Password
-  </button>
+      <input
+        type="password"
+        id="newPassInput"
+        placeholder="New Password"
+        style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;"
+      >
+
+      <button
+        type="button"
+        onclick="changeAdminPassword()"
+        style="width:100%;padding:12px;background:#e67e22;color:white;border:0;border-radius:6px;">
+        Change Password
+      </button>
+
+    </div>
+  </details>
 
 </div>
 </script>
